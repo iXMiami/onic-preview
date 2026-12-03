@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onic Car Rentals</title>
+<meta name="description" content="Exotic and luxury car rentals in Miami Beach, delivered to MIA, FLL and MCO terminals, cruise ports and hotels. Lamborghini, Rolls-Royce, Porsche and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="Onic Car Rentals | Miami Beach">
+<meta property="og:description" content="Exotic and luxury car rentals in Miami Beach, delivered to your terminal, hotel or port.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="img/logo.png">
+<meta name="robots" content="noindex">
+<style>html{-webkit-text-size-adjust:100%}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+/* VOICE occasion: luxury rental showroom, Sublime-style dark editorial layout
+   IDEA a night drive on Ocean Drive: black showroom, Onic orange as the tail-light accent
+   PICTURE full-bleed hero, yellow Ferrari on Miami Beach at sunset, booking bar over its base
+   COLOUR Onic palette: black #080808 ground, white ink, Onic orange #F15B26, warm grey #8F8A88
+   TYPE Roboto Condensed 800 uppercase display + Open Sans text (Onic's own faces)
+   LAYOUT laptop: transparent nav over hero, headline left, car right, booking bar at base; phone: stacked */
+:root{color-scheme:dark;--bg:#080808;--bg2:#121111;--bg3:#1b1a1a;--ink:#fff;--mute:#a7a2a0;--grey:#8F8A88;--line:#2a2828;--or:#F15B26;--or2:#ff7a4a}
+*{box-sizing:border-box;min-width:0}
+.light{--bg:#fff;--bg2:#f5f3f2;--ink:#111;--mute:#55504e;--grey:#7a7472;--line:#e4e0de;background:var(--bg);color:var(--ink)}
+.light.alt{background:var(--bg2)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,.cond{font-family:"Roboto Condensed",Arial Narrow,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.2vw,52px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{color:var(--mute);max-width:62ch;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;font:700 15px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;border:1.5px solid var(--or);background:var(--or);color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--or2);border-color:var(--or2)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{background:#fff;color:#000}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+/* header */
+header{position:absolute;inset:0 0 auto;z-index:10;padding:18px max(5vw,16px);display:flex;align-items:center;gap:28px}
+.logo img{height:46px;width:auto;display:block}
+nav.main{display:flex;gap:26px;margin-left:auto;font:600 15px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+nav.main a{padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--or)}
+.hcta{display:flex;gap:14px;align-items:center}
+.hcta .tel{font:600 15px "Roboto Condensed",sans-serif;white-space:nowrap}
+.lang{font:600 13px "Roboto Condensed",sans-serif;color:var(--mute);letter-spacing:.08em}
+.lang b{color:#fff}
+details.mnav{display:none;margin-left:auto}
+details.mnav summary{list-style:none;cursor:pointer;width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.4)}
+details.mnav summary::-webkit-details-marker{display:none}
+details.mnav[open] .panel{position:absolute;left:0;right:0;top:82px;background:rgba(8,8,8,.97);padding:12px max(5vw,16px) 24px;display:grid;gap:4px;border-top:1px solid var(--line)}
+.panel a{padding:12px 0;font:700 20px "Roboto Condensed",sans-serif;text-transform:uppercase;border-bottom:1px solid var(--line)}
+/* hero */
+.hero{position:relative;min-height:min(88svh,820px);display:grid;align-content:start;background:#000 url(img/hero.webp) center 100%/cover no-repeat;padding:clamp(130px,16vh,170px) max(5vw,16px) 120px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.5) 36%,rgba(0,0,0,0) 60%),linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,0) 26%)}
+.hero>*{position:relative}
+.hero .copy{max-width:620px}
+.bookwrap{position:relative;z-index:2;margin-top:24px;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.bookwrap .book{max-width:1240px;margin:0 auto;background:#0e0d0d;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(44px,7.2vw,96px);font-weight:800;line-height:.95;letter-spacing:-.01em}
+.hero p{font-size:18px;color:#f2efed;max-width:46ch;margin:18px 0 26px}
+.hero h1,.hero p{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+/* booking bar */
+.book{background:rgba(14,13,13,.92);border:1px solid var(--line);border-top:3px solid var(--or);padding:18px;display:grid;grid-template-columns:1.25fr 1.25fr 1.05fr .9fr 1.05fr .9fr .85fr auto;gap:12px;align-items:end;backdrop-filter:blur(6px)}
+.book label{display:grid;gap:6px;font:600 12.5px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.form input,.form textarea,.form select{width:100%;height:46px;background:#fff;border:1px solid #cfc9c6;color:#111;font:16px "Open Sans",sans-serif;padding:0 10px;border-radius:0}
+.book input,.book select{width:100%;height:46px;background:#0b0b0b;border:1px solid #3a3737;color:#fff;font:16px "Open Sans",sans-serif;padding:0 10px;border-radius:0;color-scheme:dark}
+.book .btn{height:46px}
+.book .note{grid-column:1/-1;font-size:13px;color:var(--grey);margin:0}
+/* usp ribbon */
+.usp{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden}
+.usp .row{display:flex;gap:44px;padding:20px max(5vw,16px);overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
+.usp .row::-webkit-scrollbar{display:none}
+.usp span{flex:none;display:flex;align-items:center;gap:12px;white-space:nowrap;font:600 15px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.07em;scroll-snap-align:start}
+.usp span::before{content:"";width:9px;height:9px;background:var(--or);transform:rotate(45deg);flex:none}
+/* services */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.svc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
+.svc article{padding:28px 22px 30px;border-right:1px solid var(--line);position:relative;transition:background .25s}
+.svc article:first-child{padding-left:0}
+.svc article:last-child{border-right:0}
+.svc article:hover{background:var(--bg2)}
+.svc .num{font:800 46px "Roboto Condensed",sans-serif;color:var(--or);line-height:1;margin-bottom:18px;display:block}
+.svc p{color:var(--mute);font-size:15px;margin:10px 0 0}
+/* fleet */
+.fleet{background:var(--bg2)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:0 18px;background:transparent;color:var(--ink);border:1px solid var(--line);font:600 14px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.07em;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:36px}
+.car{background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column;transition:border-color .25s,transform .25s}
+.car:hover{border-color:var(--or);transform:translateY(-3px)}
+.car .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#111}
+.car .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.car:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:12px;left:12px;background:var(--or);color:#fff;font:700 12px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:5px 9px}
+.car .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.car .pic{color:var(--mute);font-size:14px}
+.car .meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13.5px;color:var(--grey);margin-top:6px}
+.car .go{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center;font:700 14px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--or)}
+.car .go::after{content:"\2192";font-size:20px}
+/* about */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.about .shot{position:relative;aspect-ratio:4/3;background:url(img/about.webp) 40% center/cover}
+.about .shot{box-shadow:18px 18px 0 -2px var(--or)}
+.about .since{position:absolute;left:0;bottom:0;background:var(--or);padding:18px 22px}
+.about .since b{display:block;font:800 52px/1 "Roboto Condensed",sans-serif}
+.about .since span{font:600 13px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.1em}
+.mission{border-left:3px solid var(--or);padding:4px 0 4px 18px;margin:24px 0;font:700 22px/1.25 "Roboto Condensed",sans-serif;text-transform:uppercase}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin-top:28px}
+.pillars h3{font-size:17px;color:var(--or);margin-bottom:6px}
+.pillars p{color:var(--mute);font-size:15px;margin:0}
+/* essentials */
+.ess{background:linear-gradient(180deg,rgba(8,8,8,.86),rgba(8,8,8,.94)),url(img/luxury-suv.webp) center/cover}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.facts div{background:rgba(12,12,12,.92);padding:24px 20px}
+.facts b{display:block;font:800 clamp(26px,2.4vw,34px)/1.05 "Roboto Condensed",sans-serif;color:#fff}
+.facts span{display:block;color:var(--mute);font-size:14px;margin-top:8px}
+/* faq + locations */
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,5vw,72px)}
+.faqg h3{font-size:15px;color:var(--or);letter-spacing:.1em;margin:30px 0 4px}
+details.q{border-bottom:1px solid var(--line)}
+details.q summary{list-style:none;cursor:pointer;padding:16px 36px 16px 0;position:relative;font-weight:600}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";position:absolute;right:4px;top:10px;font:400 26px "Roboto Condensed";color:var(--or)}
+details.q[open] summary::after{content:"\2013"}
+details.q p{color:var(--mute);font-size:15px;padding-right:20px}
+.locs{background:var(--bg2);border:1px solid var(--line);padding:28px;position:sticky;top:20px;align-self:start}
+.locs ol{list-style:none;padding:0;margin:18px 0 0;counter-reset:l}
+.locs li{counter-increment:l;display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.locs li::before{content:counter(l,decimal-leading-zero);font:800 15px "Roboto Condensed";color:var(--or);flex:none;width:24px}
+.locs small{display:block;color:var(--grey);font-size:13px}
+/* contact */
+.contact{background:var(--bg2)}
+.cgrid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(32px,6vw,90px)}
+.cards{display:grid;gap:12px;margin-top:28px}
+.cards a,.cards div{display:flex;gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:var(--bg)}
+.cards a:hover{border-color:var(--or)}
+.cards i{font-style:normal;width:40px;height:40px;flex:none;display:grid;place-items:center;background:var(--or);font:700 14px "Roboto Condensed"}
+.cards small{display:block;color:var(--grey);font:600 12px "Roboto Condensed";text-transform:uppercase;letter-spacing:.1em}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form label{display:grid;gap:6px;font:600 12.5px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.form .full{grid-column:1/-1}
+.form textarea{height:130px;padding:10px;resize:vertical}
+.ok{grid-column:1/-1;border:1px solid var(--or);padding:14px 16px;font-size:15px}
+/* closing + footer */
+.closing{background:var(--or);color:#fff}
+.closing .btn{background:#080808;border-color:#080808}.closing .btn:hover{background:#fff;color:#080808;border-color:#fff}
+.closing .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+footer{background:#000;border-top:3px solid var(--or)}
+.fcols{display:grid;grid-template-columns:1.4fr repeat(4,minmax(0,1fr));gap:32px}
+.fcols h4{font-size:15px;letter-spacing:.1em;color:var(--or);margin-bottom:14px}
+.fcols a,.fcols p{display:block;color:var(--mute);font-size:14.5px;padding:4px 0;margin:0}
+.fcols a:hover{color:#fff}
+.social{display:flex;gap:10px;margin-top:16px}
+.social a{width:40px;height:40px;display:grid;place-items:center;border:1px solid #333;font:700 13px "Roboto Condensed";color:#fff;padding:0}
+.social a:hover{background:var(--or);border-color:var(--or)}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:22px;border-top:1px solid #222;color:var(--grey);font-size:13px}
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:20;background:#25D366;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+@media(max-width:1180px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.book{grid-template-columns:repeat(4,minmax(0,1fr))}.book .btn{grid-column:span 2}.svc{grid-template-columns:repeat(3,minmax(0,1fr))}.svc article{border-bottom:1px solid var(--line)}.svc article:first-child{padding-left:22px}.fcols{grid-template-columns:repeat(3,minmax(0,1fr))}.fcols>div:first-child{grid-column:1/-1}}
+@media(max-width:980px){.hero::before{background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.35) 75%),linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,0) 30%)}nav.main,.hcta .tel,.lang{display:none}details.mnav{display:block}.about,.two,.cgrid{grid-template-columns:1fr}.about .shot{aspect-ratio:16/10}.locs{position:static}}
+@media(max-width:640px){header{padding-top:14px}.logo img{height:38px}.hcta .btn{display:none}.grid{grid-template-columns:1fr}.hero{background:#080808 url(img/hero.webp) 46% 100%/auto 340px no-repeat;padding-top:110px;padding-bottom:330px;min-height:auto}.hero::before{background:linear-gradient(180deg,#080808 0%,#080808 calc(100% - 340px),rgba(8,8,8,.0) calc(100% - 270px))}.hero h1{font-size:44px}.bookwrap{margin-top:-30px}.book{grid-template-columns:repeat(2,minmax(0,1fr))}.book .wide,.book .btn{grid-column:1/-1}.svc{grid-template-columns:1fr}.svc article{border-right:0;padding-left:0!important}.pillars,.form{grid-template-columns:1fr}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* light trails canvas + speedometer gauges */
+.trails{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.has-trails{position:relative;overflow:hidden}
+.has-trails>.wrap{position:relative;z-index:1}
+.nums{background:#080808;color:#fff}
+.gauges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:44px}
+.gauge{text-align:center}
+.gauge svg{width:100%;max-width:230px;height:auto;display:block;margin:0 auto}
+.gauge .val{font:800 clamp(34px,3.6vw,48px)/1 "Roboto Condensed",sans-serif;margin-top:4px;color:#fff;font-variant-numeric:tabular-nums}
+.gauge .lbl{display:block;margin-top:14px;font:600 14px "Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#a7a2a0}
+.needle{transform-origin:100px 100px;transition:transform 1.8s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:780px){.gauges{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 18px}}
+@media(prefers-reduced-motion:reduce){.needle{transition:none}}
+
+/* circuit lines on light sections: a race-track drawn as you scroll */
+.light{position:relative;overflow:hidden}
+.light>.wrap{position:relative;z-index:1}
+.light::after{content:"";position:absolute;top:-30%;bottom:-30%;left:-40%;width:80%;z-index:0;pointer-events:none;
+ background:linear-gradient(105deg,rgba(255,255,255,0) 0%,rgba(214,204,198,.0) 28%,rgba(214,204,198,.22) 40%,rgba(255,255,255,.95) 49%,rgba(255,240,232,.4) 52%,rgba(241,91,38,.035) 56%,rgba(214,204,198,.18) 62%,rgba(255,255,255,0) 76%);
+ transform:translateX(-60%) skewX(-8deg);animation:sheen 11s cubic-bezier(.45,0,.25,1) var(--sd,0s) infinite;animation-play-state:paused;will-change:transform}
+.light.sheen-on::after{animation-play-state:running}
+@keyframes sheen{0%{transform:translateX(-60%) skewX(-8deg)}62%,100%{transform:translateX(230%) skewX(-8deg)}}
+@media(prefers-reduced-motion:reduce){.light::after{display:none}}
+.circuit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;--g:max(max(5vw,16px),calc(50% - 620px));
+ -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(var(--g) - 14px),transparent calc(var(--g) - 2px),transparent calc(100% - var(--g) + 2px),#000 calc(100% - var(--g) + 14px)),linear-gradient(180deg,#000 0,#000 28px,transparent 44px,transparent calc(100% - 44px),#000 calc(100% - 28px));
+ mask-image:linear-gradient(90deg,#000 0,#000 calc(var(--g) - 14px),transparent calc(var(--g) - 2px),transparent calc(100% - var(--g) + 2px),#000 calc(100% - var(--g) + 14px)),linear-gradient(180deg,#000 0,#000 28px,transparent 44px,transparent calc(100% - 44px),#000 calc(100% - 28px));
+ -webkit-mask-composite:source-over;mask-composite:add}
+.circuit .tread{fill:none;stroke:#e3ddda;stroke-width:9;stroke-dasharray:2.5 3.5;vector-effect:non-scaling-stroke}
+.light.alt .circuit .tread{stroke:#dcd5d1}
+.circuit .rev{fill:none;stroke:#fff;stroke-width:60;vector-effect:non-scaling-stroke;stroke-linecap:round}
+/* stacking cards: each section rises and stacks over the previous one */
+.stack{position:sticky;top:0}
+.stack+.stack,.stack+footer{border-radius:26px 26px 0 0;box-shadow:0 -18px 40px rgba(0,0,0,.28)}
+.stackhead{background:var(--bg);padding-bottom:36px}
+footer{position:relative;z-index:20}
+@media(prefers-reduced-motion:reduce){.stack{position:relative;top:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top" aria-label="Onic Car Rentals home"><img src="img/logo.png" alt="Onic Car Rentals"></a>
+  <nav class="main" aria-label="Main">
+    <a href="#fleet">Fleet</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="hcta">
+    <a class="tel" href="tel:+19542480903">+1 (954) 248-0903</a>
+    <a class="btn" href="#book">Reserve now</a>
+  </div>
+  <details class="mnav">
+    <summary aria-label="Menu"><svg width="22" height="16" viewBox="0 0 22 16" fill="#fff"><rect width="22" height="2"/><rect y="7" width="22" height="2"/><rect y="14" width="22" height="2"/></svg></summary>
+    <div class="panel"><a href="#fleet">Fleet</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="tel:+19542480903">+1 (954) 248-0903</a></div>
+  </details>
+</header>
+
+<div class="stack stackhead">
+<section class="hero" id="top">
+  <div class="copy">
+    <h1>Miami Beach,<br>driven in style</h1>
+    <p>Exotic and luxury car rentals delivered to your airline terminal, hotel or port. No lines, by appointment only.</p>
+    <div class="ctas"><a class="btn" href="#fleet">Explore the fleet</a><a class="btn ghost" href="#services">Our services</a></div>
+  </div>
+</section>
+<div class="bookwrap">
+  <form class="book" id="book" onsubmit="return false">
+    <label class="wide">Pickup location<select id="pl"></select></label>
+    <label class="wide">Dropoff location<select id="dl"></select></label>
+    <label>Pickup date<input type="date" id="pd"></label>
+    <label>Time<select id="pt"></select></label>
+    <label>Dropoff date<input type="date" id="dd"></label>
+    <label>Time<select id="dt"></select></label>
+    <label>Driver age<select id="age"><option>25 and up</option><option>21-24</option></select></label>
+    <a class="btn" id="go" href="https://oniccarrentals.com/">See availability</a>
+    <p class="note" id="bnote">Checks live rates and availability in Onic's booking system.</p>
+  </form>
+</div>
+
+<div class="usp" style="margin-top:36px;border-bottom:0"><div class="row">
+  <span>Airline terminal delivery</span><span>Hotel &amp; port delivery</span><span>No lines, by appointment</span><span>Staff in your language</span><span>Luggage &amp; purchase storage</span><span>SunPass in every car</span><span>Free additional driver</span><span>Chauffeur on request</span><span>Since 2014</span>
+</div></div>
+
+</div>
+
+<section class="stack band light" id="services"><div class="wrap">
+  <div class="svc-head"><h2>Our services</h2><p class="lead" style="margin:0">Our service starts before you land in Miami and ends when you are back at your gate.</p></div>
+  <div class="svc">
+    <article><span class="num">01</span><h3>Delivery &amp; pick-up</h3><p>At MIA, FLL and MCO terminals, the ports of Miami and Port Everglades, or wherever you are staying.</p></article>
+    <article><span class="num">02</span><h3>Chauffeur service</h3><p>Prefer to be driven? Ask our sales team for a driver with your car.</p></article>
+    <article><span class="num">03</span><h3>Luggage shuttle</h3><p>Bags don't fit the supercar? We take the rest to your hotel, by appointment.</p></article>
+    <article><span class="num">04</span><h3>Purchase reception</h3><p>We receive and safely store your online purchases and luggage until your return.</p></article>
+    <article><span class="num">05</span><h3>Extras</h3><p>Baby seat, GPS and on-board Wi-Fi, added when you book.</p></article>
+  </div>
+</div></section>
+
+<section class="stack band fleet light alt" id="fleet"><div class="wrap">
+  <div class="svc-head"><h2>Our fleet</h2><div class="chips" role="group" aria-label="Filter fleet">
+    <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="exotic">Exotic</button><button aria-pressed="false" data-f="luxury">Luxury</button><button aria-pressed="false" data-f="family">Family &amp; SUV</button><button aria-pressed="false" data-f="more">Boat &amp; RV</button>
+  </div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="stack band nums has-trails" aria-label="Onic in numbers"><canvas class="trails"></canvas><div class="wrap">
+  <h2>Onic by the numbers</h2>
+  <div class="gauges" id="gauges"></div>
+</div></section>
+
+<section class="stack band light" id="about"><div class="wrap about">
+  <div class="shot" role="img" aria-label="White Lamborghini convertible in Miami"><div class="since"><b>2014</b><span>Miami Beach</span></div></div>
+  <div>
+    <h2>More than incredible cars</h2>
+    <p class="lead" style="margin-top:22px">Onic Car Rentals was founded in 2014 by a young, car-loving entrepreneur who set out to fill the gap in luxury rentals with exclusive, personal service. With a team fully committed to your satisfaction, we deliver an unforgettable experience.</p>
+    <div class="mission">Our mission: to be the #1 luxury car rental in Miami.</div>
+    <div class="pillars">
+      <div><h3>Save time</h3><p>Receive and return the car at your airline terminal or where you stay. No lines.</p></div>
+      <div><h3>Convenience</h3><p>We receive and store your purchases and luggage until the day you fly home.</p></div>
+      <div><h3>Safety</h3><p>You are greeted at the terminal by a team member who speaks your language.</p></div>
+      <div><h3>Tranquility</h3><p>Support before, during and after your trip, from the car to Florida's driving rules.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="stack band ess has-trails"><canvas class="trails"></canvas><div class="wrap">
+  <h2>Rental essentials</h2>
+  <p class="lead" style="margin-top:18px">The short version of our policies. Full answers are in the FAQ below.</p>
+  <div class="facts">
+    <div><b>21+</b><span>Minimum driver age, clean record</span></div>
+    <div><b>Passport</b><span>International licence accepted with valid passport</span></div>
+    <div><b>Credit card</b><span>Visa, Mastercard, Amex. No debit or cash</span></div>
+    <div><b>$250–5,000</b><span>Refundable hold, by vehicle category</span></div>
+    <div><b>100–200 mi</b><span>Included per day, by category</span></div>
+    <div><b>Florida</b><span>In-state driving; over 250 mi needs approval</span></div>
+  </div>
+</div></section>
+
+<section class="stack band light" id="faq"><div class="wrap two">
+  <div class="faqg"><h2>FAQ</h2><div id="faqs"></div></div>
+  <aside class="locs" aria-label="Pickup locations">
+    <h3>Pickup &amp; dropoff</h3>
+    <ol id="locs"></ol>
+    <p style="color:var(--grey);font-size:13.5px;margin:16px 0 0">Delivery fee may apply. Orlando served on rentals of 7 days or more.</p>
+  </aside>
+</div></section>
+
+<section class="stack band contact light alt" id="contact"><div class="wrap cgrid">
+  <div>
+    <h2>Get in touch</h2>
+    <p class="lead" style="margin-top:18px">Tell us your dates and the car you are dreaming of. Our team will answer in your language.</p>
+    <div class="cards">
+      <a href="tel:+19542480903"><i>TEL</i><span><small>Phone</small>+1 (954) 248-0903</span></a>
+      <a href="https://api.whatsapp.com/send?phone=5565984046666&amp;text=OnicCarRentals"><i>WA</i><span><small>WhatsApp</small>+55 (65) 98404-6666</span></a>
+      <a href="mailto:info@oniccarrentals.com"><i>@</i><span><small>Email</small>info@oniccarrentals.com</span></a>
+      <a href="https://goo.gl/maps/Go6kCQZpEbT2"><i>MAP</i><span><small>Showroom</small>1000 Lincoln Rd, Miami Beach, FL 33139</span></a>
+    </div>
+  </div>
+  <form class="form" id="cform">
+    <label>Name<input id="cn" required autocomplete="name"></label>
+    <label>Email<input id="ce" type="email" required autocomplete="email"></label>
+    <label>Phone / WhatsApp<input id="cp" type="tel" autocomplete="tel"></label>
+    <label>Vehicle<select id="cv"></select></label>
+    <label class="full">Message<textarea id="cm" placeholder="Dates, pickup location, questions"></textarea></label>
+    <div class="full"><button class="btn" type="submit">Send request</button></div>
+  </form>
+</div></section>
+
+<section class="stack band closing"><div class="wrap">
+  <h2 style="max-width:16ch">Your Miami story starts with the keys</h2>
+  <a class="btn" href="#book">Reserve now</a>
+</div></section>
+
+<footer class="band" style="padding-bottom:28px"><div class="wrap">
+  <div class="fcols">
+    <div><img src="img/logo.png" alt="Onic Car Rentals" style="height:44px"><p style="max-width:30ch;margin-top:14px">Luxury and exotic car rentals in Miami Beach since 2014.</p>
+      <div class="social"><a href="https://www.facebook.com/oniccarrentals" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.2c0-.8.2-1.2 1.3-1.2H17V2h-2.6C11.6 2 10.7 3.5 10.7 6v2H8.5v3h2.2v11H14V11h2.6l.4-3z"/></svg></a><a href="https://www.instagram.com/oniccarrentals" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://twitter.com/oniccarrentals" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 2h3.4l-7.4 8.5L22.5 22h-6.8l-5.3-7-6.1 7H.9l7.9-9L.5 2h7l4.8 6.4zm-1.2 18h1.9L6.5 3.9H4.5z"/></svg></a><a href="https://www.youtube.com/channel/UC07OJbNS6Qo5Lm-p5TUQZmA" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a></div></div>
+    <div><h4>Onic</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+    <div><h4>Fleet</h4><a href="#fleet">Exotic</a><a href="#fleet">Luxury</a><a href="#fleet">SUV &amp; Mini-Van</a><a href="#fleet">Boat &amp; MotorHome</a></div>
+    <div><h4>Services</h4><a href="#services">Delivery &amp; pick-up</a><a href="#services">Chauffeur</a><a href="#services">Luggage shuttle</a><a href="#services">Extras</a></div>
+    <div><h4>Contact</h4><p>+1 (954) 248-0903</p><p>+55 (65) 98404-6666</p><p>info@oniccarrentals.com</p><p>1000 Lincoln Rd, Miami Beach</p></div>
+  </div>
+  <div class="legal"><span>© 2026 Onic Car Rentals. All rights reserved.</span><span>Preview build. Hero: Ocean Drive photo (Unsplash) with the car added digitally.</span></div>
+</div></footer>
+
+<a class="wa" href="https://api.whatsapp.com/send?phone=5565984046666&amp;text=OnicCarRentals" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .1 0 .7-.2 1.4Z"/></svg></a>
+
+<script>
+{
+const FLEET=[
+ {id:16828,cat:'Exotic',pic:'BMW M4 Competition',img:'exotic',f:'exotic',seats:4},
+ {id:16827,cat:'Exotic Convertible',pic:'Lamborghini Huracán EVO Spyder',img:'exotic-convertible',f:'exotic',seats:2},
+ {id:16829,cat:'Convertible',pic:'Ford Mustang Convertible',img:'convertible',f:'luxury',seats:4},
+ {id:16826,cat:'Luxury Sedan',pic:'Porsche Panamera',img:'luxury-sedan',f:'luxury',seats:4},
+ {id:16825,cat:'Luxury SUV',pic:'Rolls-Royce Cullinan',img:'luxury-suv',f:'luxury',seats:5},
+ {id:16822,cat:'Electric',pic:'Tesla Cybertruck',img:'eletric',f:'luxury',seats:5},
+ {id:16823,cat:'SUV',pic:'Jeep Grand Wagoneer',img:'suv',f:'family',seats:7},
+ {id:16824,cat:'Mini-Van',pic:'Kia Carnival',img:'mini-van',f:'family',seats:7},
+ {id:17484,cat:'Boat',pic:'Motor yacht',img:'boat',f:'more',seats:'12+'},
+ {id:17489,cat:'MotorHome',pic:'Class A motorhome',img:'motorhome',f:'more',seats:'6+'}];
+const LOCS=[[3642,'Onic Car Rentals','1000 Lincoln Rd, Miami Beach'],[3644,'Miami International Airport (MIA)','At your airline terminal'],[4252,'Port of Miami','Cruise terminals'],[4254,'Hotel in Miami / Fort Lauderdale','Wherever you are staying'],[4256,'Fort Lauderdale-Hollywood Airport (FLL)','At your airline terminal'],[4258,'Port Everglades, Fort Lauderdale','Cruise terminals'],[4262,'Orlando International Airport (MCO)','Rentals of 7+ days']];
+const FAQ=[
+ ['Requirements',[["Can I use my international driver's license?","Yes. Vehicles are available to international visitors with a valid passport and a driver's licence from their home country."],["What are your age requirements?","Drivers over 21 with clean driving records may rent. DUI convictions, major moving violations or similar infractions prohibit renting."],["Do I need insurance?","Yes, insurance is required by state law."]]],
+ ['Our service',[["Where is the vehicle delivered and picked up?","At Miami, Fort Lauderdale and Orlando airports directly at your airline terminal, at the Miami and Fort Lauderdale ports, or wherever you are staying. Orlando and surrounding areas are served on rentals of 7 days or more. Delivery fee may apply."],["For hotel delivery, do I need to be there?","Yes, the customer must be present to sign the rental agreement and the checklist."],["Can you take luggage that doesn't fit in the car?","Yes, shuttle or baggage services are offered at additional cost with prior appointment."],["Do you offer a driver?","Yes, please contact our sales team for this additional service."],["Do you rent cars by the hour?","Yes, but the minimum charge is one day."],["Can I rent for only 1 day on a weekend?","There is a 2-night minimum on weekends and holidays. A 1-day weekend rental may be offered depending on availability, not guaranteed."]]],
+ ['Payment',[["When should I pay?","Payment is due right after the reservation. The vehicle is fully booked only after full payment."],["Which payment methods do you accept?","Credit cards only (Visa, Mastercard and American Express) for rental, damages, deposits and fees. No debit cards or cash deposits."],["Do I need a deposit, and how much?","Yes. A pre-authorization on your credit card from $250 to $5,000 depending on the vehicle category, for tolls, fines or damages. Check the amount before finishing your reservation."],["Is the deposit debited from my account?","No. It is a hold on your credit card limit, normally released by your bank about 7 business days after drop-off. No need to ask us to cancel it."],["Can I use another person's credit card?","Yes, but the cardholder is added to the contract as a driver and must be present with identification to sign at delivery."]]],
+ ['Additional',[["Can other people drive?","Yes. Add a driver at no extra cost when booking, if they are over 21 with a valid passport and licence. Drivers cannot be added after delivery."],["Do you offer extras?","Baby seat, GPS and on-board Wi-Fi. Prices are shown during your reservation."],["Do the vehicles have SunPass?","Yes. You pay only the tolls plus administrative fees."]]],
+ ['Cancellation',[["Can I cancel my reservation?","Our luxury fleet is limited and your vehicle is locked for you once booked. Cancellations, changes and no-shows are charged 100% of the rental total, with no refund. Please book only if you are sure."]]],
+ ['Returning vehicles',[["Can I return the car at any time?","No. Returns are pre-scheduled in your contract. Changes of time or location carry administrative charges."],["Is there a fuel charge?","Return the car with the same fuel level as delivered, or the per-gallon rate in your agreement applies."],["Can I drive out of state?","No. Vehicles must stay in Florida, and trips over 250 miles (400 km) from Miami Beach need written authorization."],["How many miles per day?","Between 100 and 200 miles per day depending on the category. Extra mileage is charged on return."],["What if I get a ticket?","The renter is liable for all tickets, fees, towing and impound costs. Pay the authorities directly, or Onic charges the amount plus an administrative fee."],["Is smoking allowed?","No. Smoking, eating or drinking inside is prohibited, with a $250 to $1,000 fine. Extremely dirty returns incur extra costs."]]],
+ ['Others',[["Are you licensed?","Yes."],["Is there anything I can't do with the car?","No illegal use, unlicensed drivers, towing, speeding, unpaved roads, hire or limo service, racing or track days, driving lessons, or professional filming without written authorization. Prohibited use allows us to disable and retrieve the vehicle and charge damages and fees."]]]];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const BASE='https://oniccarrentals.com/set.aspx';
+let filter='all';
+function bookUrl(vid){
+  const q=`pickupDate=${$('#pd').value}T${$('#pt').value}&dropoffDate=${$('#dd').value}T${$('#dt').value}&pickupId=${$('#pl').value}&dropoffId=${$('#dl').value}&redir=${encodeURIComponent('/english/rent/quote.aspx')}`;
+  return BASE+'?'+q.replace(/:/g,'%3a')+(vid?'&vehicleId='+vid:'');
+}
+function renderFleet(){
+  $('#grid').innerHTML=FLEET.filter(c=>filter==='all'||c.f===filter).map(c=>`<a class="car" href="${esc(bookUrl(c.id))}"><div class="ph"><img src="img/${esc(c.img)}.webp" alt="${esc(c.pic)}" loading="lazy"><span class="tag">${esc({exotic:'Exotic',luxury:'Luxury',family:'Family',more:'Boat & RV'}[c.f])}</span></div><div class="body"><h3>${esc(c.cat)}</h3><span class="pic">Pictured: ${esc(c.pic)}</span><div class="meta"><span>${esc(c.seats)} seats</span></div><span class="go">Check rates</span></div></a>`).join('');
+}
+function update(){
+  if($('#dd').value<=$('#pd').value){const d=new Date($('#pd').value+'T12:00');d.setDate(d.getDate()+1);$('#dd').value=iso(d)}
+  $('#go').href=bookUrl();
+  const n=Math.round((new Date($('#dd').value+'T'+$('#dt').value)-new Date($('#pd').value+'T'+$('#pt').value))/864e5);
+  $('#bnote').textContent=`${Math.max(n,1)} day${n>1?'s':''} selected. Checks live rates and availability in Onic's booking system.`;
+  renderFleet();
+}
+const SHORT={3642:'Onic showroom, Miami Beach',3644:'Miami Airport (MIA)',4252:'Port of Miami',4254:'Hotel, Miami / Ft. Lauderdale',4256:'Ft. Lauderdale Airport (FLL)',4258:'Port Everglades',4262:'Orlando Airport (MCO)'};
+const locOpts=LOCS.map(l=>`<option value="${l[0]}">${esc(SHORT[l[0]])}</option>`).join('');
+$('#pl').innerHTML=locOpts;$('#dl').innerHTML=locOpts;$('#pl').value=$('#dl').value='3644';
+const times=Array.from({length:24},(_,h)=>`<option value="${String(h).padStart(2,'0')}:00">${(h%12)||12}:00 ${h<12?'AM':'PM'}</option>`).join('');
+$('#pt').innerHTML=times;$('#dt').innerHTML=times;$('#pt').value=$('#dt').value='12:00';
+const t=new Date();t.setDate(t.getDate()+7);$('#pd').value=iso(t);$('#pd').min=iso(new Date());t.setDate(t.getDate()+3);$('#dd').value=iso(t);
+$('#pl').addEventListener('change',()=>{$('#dl').value=$('#pl').value;update()});
+['#dl','#pd','#pt','#dd','#dt'].forEach(s=>$(s).addEventListener('change',update));
+document.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.f;document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderFleet()}));
+$('#locs').innerHTML=LOCS.map(l=>`<li><span>${esc(l[1])}<small>${esc(l[2])}</small></span></li>`).join('');
+$('#faqs').innerHTML=FAQ.map(([g,qs])=>`<h3>${esc(g)}</h3>`+qs.map(([q,a])=>`<details class="q"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')).join('');
+$('#cv').innerHTML='<option>Not sure yet</option>'+FLEET.map(c=>`<option>${esc(c.cat)}</option>`).join('');
+$('#cform').addEventListener('submit',e=>{e.preventDefault();const old=$('#cform .ok');if(old)old.remove();const d=document.createElement('div');d.className='ok';d.textContent=`Thanks, ${$('#cn').value}. In this preview the form is not connected yet, so nothing was sent. On the live site it will go to info@oniccarrentals.com.`;$('#cform').appendChild(d)});
+const GAUGES=[[2014,'Serving Miami since',1990,2026],[10,'Vehicle categories',0,12],[7,'Pickup & dropoff points',0,10],[3,'Airports served',0,4]];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ticks=Array.from({length:25},(_,i)=>{const a=(-210+i*10)*Math.PI/180,r1=i%4?82:76;return `<line x1="${100+Math.cos(a)*r1}" y1="${100+Math.sin(a)*r1}" x2="${100+Math.cos(a)*88}" y2="${100+Math.sin(a)*88}" stroke="${i>19?'#F15B26':'#5a5655'}" stroke-width="${i%4?1.5:3}"/>`}).join('');
+$('#gauges').innerHTML=GAUGES.map(([v,l])=>`<div class="gauge" data-v="${v}"><svg viewBox="0 0 200 160" aria-hidden="true"><path d="M ${100+Math.cos(-210*Math.PI/180)*94} ${100+Math.sin(-210*Math.PI/180)*94} A 94 94 0 1 1 ${100+Math.cos(30*Math.PI/180)*94} ${100+Math.sin(30*Math.PI/180)*94}" fill="none" stroke="#1d1b1b" stroke-width="6"/>${ticks}<g class="needle" style="transform:rotate(-120deg)"><line x1="100" y1="100" x2="100" y2="24" stroke="#F15B26" stroke-width="3.5" stroke-linecap="round"/></g><circle cx="100" cy="100" r="7" fill="#F15B26"/><circle cx="100" cy="100" r="3" fill="#080808"/></svg><div class="val">${v}</div><span class="lbl">${esc(l)}</span></div>`).join('');
+function runGauges(){document.querySelectorAll('.gauge').forEach((g,i)=>{const [v,,lo,hi]=GAUGES[i];const ang=-120+240*(v-lo)/(hi-lo);g.querySelector('.needle').style.transform=`rotate(${ang}deg)`;const el=g.querySelector('.val');if(reduce){el.textContent=v;return}const t0=performance.now(),from=lo;const step=t=>{const k=Math.min(1,(t-t0)/1800),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(v-from)*e);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+const gio=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){runGauges();gio.disconnect()}},{threshold:.35});gio.observe($('#gauges'));
+document.querySelectorAll('.gauge .val').forEach(e=>e.textContent=reduce?e.textContent:'0');
+/* light trails: long-exposure headlight streaks drifting across dark bands */
+document.querySelectorAll('canvas.trails').forEach(cv=>{
+  const ctx=cv.getContext('2d');let W=0,H=0,vis=false,raf=0,seed=7;
+  const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const lines=Array.from({length:innerWidth<700?5:9},(_,i)=>({y:rnd(),amp:.05+rnd()*.12,ph:rnd()*6.28,sp:.00004+rnd()*.00005,len:.25+rnd()*.35,col:i%4===3?'255,236,220':'241,91,38',w:1+rnd()*2.2,off:rnd()}));
+  const size=()=>{const r=devicePixelRatio>1?1.5:1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;ctx.setTransform(r,0,0,r,0,0)};
+  const draw=t=>{ctx.clearRect(0,0,W,H);ctx.globalCompositeOperation='lighter';
+    lines.forEach(l=>{const head=((t*l.sp+l.off)%1.6)-.3;const tail=head-l.len;const pts=[];for(let k=0;k<=40;k++){const x=tail+(head-tail)*k/40;pts.push([x*W,(l.y+Math.sin(x*3+l.ph)*l.amp)*H])}
+      const g=ctx.createLinearGradient(pts[0][0],0,pts[40][0],0);g.addColorStop(0,`rgba(${l.col},0)`);g.addColorStop(.85,`rgba(${l.col},.38)`);g.addColorStop(1,`rgba(${l.col},.75)`);
+      ctx.strokeStyle=g;ctx.lineWidth=l.w;ctx.lineCap='round';ctx.shadowColor=`rgba(${l.col},.8)`;ctx.shadowBlur=10;ctx.beginPath();pts.forEach(([x,y],k)=>k?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke()});
+    ctx.globalCompositeOperation='source-over'};
+  const loop=t=>{draw(t);if(vis&&!reduce)raf=requestAnimationFrame(loop)};
+  size();draw(9000);new ResizeObserver(()=>{size();draw(performance.now())}).observe(cv);
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;cancelAnimationFrame(raf);if(vis&&!reduce)raf=requestAnimationFrame(loop)}).observe(cv);
+});
+/* paint sheen: a soft band of light sliding over the white sections, like light across polished paint */
+document.querySelectorAll('section.light').forEach((sec,i)=>{sec.style.setProperty('--sd',(i*2.3)+'s');
+  new IntersectionObserver(es=>sec.classList.toggle('sheen-on',es[0].isIntersecting)).observe(sec)});
+const stacks=[...document.querySelectorAll('.stack')];
+function pin(){const vh=window.innerHeight;stacks.forEach((el,i)=>{el.style.zIndex=i+1;el.style.top=Math.min(0,vh-el.offsetHeight)+'px'})}
+const ro=new ResizeObserver(pin);stacks.forEach(el=>ro.observe(el));window.addEventListener('resize',pin);pin();
+update();
+}
+</script>
+</body>
+</html>
